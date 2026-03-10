@@ -1,0 +1,15 @@
+{
+  "name": "agent79-bot",
+  "version": "1.0.0",
+  "description": "Ads Intelligence Bot - Agence 79",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "botbuilder": "^4.21.0",
+    "botframework-connector": "^4.21.0",
+    "restify": "^11.1.0"
+  }
+}

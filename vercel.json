@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "functions": {
+    "api/messages.js": {
+      "memory": 256,
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/messages",
+      "dest": "/api/messages.js"
+    },
+    {
+      "src": "/",
+      "dest": "/api/messages.js"
+    }
+  ]
+}
